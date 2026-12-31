@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harikantsharmag.github.io/ios-config-auditor/sitemap.xml
+Sitemap: https://harikantsharmag.github.io/FairRead-Hospital-Readmission-ML/sitemap.xml
+Sitemap: https://harikantsharmag.github.io/raspberry-pi-tic-tac-toe/sitemap.xml
+Sitemap: https://harikantsharmag.github.io/whynotfound/sitemap.xml
